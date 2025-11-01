@@ -1,0 +1,23 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.skill-card, .project-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+}
+.skill-card:hover, .project-card:hover {
+  transform: translateY(-5px);
+  background: rgba(99, 102, 241, 0.2);
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+#lottie-profile {
+  animation: floatY 6s ease-in-out infinite;
+}
